@@ -1,0 +1,6 @@
+{
+  "name": "Titanic Survival Lab",
+  "description": "Leakage-aware, group-informed machine learning workbench replicating the Suhail Solver v6 ensemble across five classifiers on the Titanic manifest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
